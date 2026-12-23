@@ -1,0 +1,8 @@
+config.py
+.venv/
+sensor_data.csv
+sensor_data.json
+FinalProject/
+系統架構圖.png
+裝置爆炸圖.png
+__pycache__/
