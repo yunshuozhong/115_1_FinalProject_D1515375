@@ -15,18 +15,18 @@
 | USB 傳輸線 | 1 | 供電及程式燒錄 |
 
 3-2.接線表
-| 元件 | 元件腳位 | ESP32 接腳 |
-|---|---|---|
-| DHT11 | S | GPIO 4 |
-| DHT11 | VCC | 3.3V |
-| DHT11 | GND | GND |
-| RGB LED | 紅色 | GPIO 21 |
-| RGB LED | 綠色 | GPIO 18 |
-| RGB LED | 藍色 | GPIO 19 |
-| RGB LED | GND | GND |
-| 蜂鳴器 | I/O | GPIO 22 |
-| 蜂鳴器 | VCC | 3.3V |
-| 蜂鳴器 | GND | GND |
+| 元件 | 元件腳位 | ESP32 接腳 | 電壓 | 備註 |
+| :--- | :---: | :---: | :---: | :--- |
+| DHT11 | S | GPIO 4 | 3.3V | 感測訊號 |
+| DHT11 | VCC | 3.3V | 3.3V | 電源 |
+| DHT11 | GND | GND | 0V | 接地 |
+| RGB LED | 紅色 | GPIO 21 | 3.3V GPIO | 串聯 220Ω |
+| RGB LED | 綠色 | GPIO 18 | 3.3V GPIO | 串聯 220Ω |
+| RGB LED | 藍色 | GPIO 19 | 3.3V GPIO | 串聯 220Ω |
+| RGB LED | 共用腳 | GND | 0V | 共陰極 |
+| 蜂鳴器 | I/O | GPIO 22 | 3.3V GPIO | 主動式、低電位觸發 |
+| 蜂鳴器 | VCC | 3.3V | 3.3V | 電源 |
+| 蜂鳴器 | GND | GND | 0V | 接地 |
 
 4-1.系統架構圖
 ![alt text](系統架構圖.png)
